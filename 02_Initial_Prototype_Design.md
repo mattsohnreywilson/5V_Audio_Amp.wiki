@@ -1,4 +1,4 @@
-# Initial Design
+# Initial Design:
 
 ## Pre-Simulated Prototype Drawing
 
