@@ -40,7 +40,7 @@ This distortion had an amplitude of around 45mVpk which showed that there was so
 
 ![image](https://user-images.githubusercontent.com/113714411/190716850-dfeaae16-3116-4087-b02b-38d83c293134.png)
 
-The Iquiescent was roughly 35mA which was way too high for transistors and I needed to adjust some component values in the circuit. I adjusted the Rbias resistors with 1.4kΩ to drop that Iquiescent to only a few mA. I also adjusted my feedback loop gain by changing R11 to 22kΩ.
+The Iquiescent was roughly 35mA which was way too high for transistors and I needed to adjust some component values in the circuit. I adjusted the Rbias resistors with 1.4kΩ to drop that Iquiescent to only a few mA. I also adjusted my feedback loop gain by changing R11 to 22kΩ.<br/>
 
 With these adjustments, I got the final output signal to look like this:
 
