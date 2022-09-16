@@ -12,8 +12,14 @@ Max SPL = 100dB
 
 ### MH40 Relevant Audio Specs
 
-Max Voltage = 1.8Vrms or 2.55Vpp
+Max Voltage = 1.8Vrms or 2.55Vpk
 Max Current = 60mA
 Max SPL = 124dB
 Impedance = 32Ω
 Efficiency = 104dB/1mW
+
+### Estimated iPhone 11 DAC Limits for MH40
+
+Max Power = 0.96mW
+Max Vrms = 175mVrms
+Max Vpk = 245mVpk
