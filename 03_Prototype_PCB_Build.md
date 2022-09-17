@@ -76,7 +76,7 @@ IC Op Amp 4-Ckt on Digi-Key via Onsemi ([link](https://www.digikey.com/en/produc
 
 ![image](https://user-images.githubusercontent.com/113714411/190724193-e1793f72-8c7a-496b-a589-c8c9ce180c71.png)
 
-# I/O Connectors
+## I/O Connectors
 
 2.5mm Audio Jack on Digi-Key via CUI Devices ([link](https://www.digikey.com/en/products/detail/cui-devices/SJ1-2503A/738680)) x 2
 
@@ -89,6 +89,16 @@ IC Op Amp 4-Ckt on Digi-Key via Onsemi ([link](https://www.digikey.com/en/produc
 5.5mm Jack Power Supply on Digi-Key via Tensility International Corp ([link](https://www.digikey.com/en/products/detail/tensility-international-corp/16-00015/10324406)) x 1
 
 ![image](https://user-images.githubusercontent.com/113714411/190842273-03f8295b-f6e2-4f84-a4e5-050c93aa29bb.png)
+
+## Standoffs
+
+M4 22mm Nylon Standoff on Digi-Key via Essentra Components ([link](https://www.digikey.com/en/products/detail/essentra-components/HTSN-M4-20-8-1/3813430)) x 4
+
+![image](https://user-images.githubusercontent.com/113714411/190842738-4a8b2bf3-04da-47f0-a891-b0f24e88bd02.png)
+
+M4 5mm Steel Screw on Digi-Key via B&F Fastener Supply ([link](https://www.digikey.com/en/products/detail/b-f-fastener-supply/MPMS-004-0005-PH/274958)) x 4
+
+![image](https://user-images.githubusercontent.com/113714411/190842908-0bee4f89-131e-423e-b20b-92cd0a01a5e3.png)
 
 # Altium Library Creation
 
