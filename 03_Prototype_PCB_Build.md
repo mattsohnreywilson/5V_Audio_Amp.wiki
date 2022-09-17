@@ -6,7 +6,7 @@
 
 ![image](https://user-images.githubusercontent.com/113714411/190839499-feaa7562-873f-4db0-b11b-a079d4fe831c.png)
 
-47uF 1206 Ceramic Cap on Digi-Key via Kemet ([link](https://www.digikey.com/en/products/detail/kemet/C1206C476M8PAC7800/1950668?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRAHZYBWMKkAsABgA5KAme8KgTjdnJABdAgAcALlBABlMQCcAlgDsA5iAC%2BDAGwIQySOmz4ipEMwDM5MBGEhxkmQpXqCbRrG469B3AWKQy-AAEAK0AYkKiEpAgAKqK8mIA8igAsjhoWACusjjOIAC02tC6UHKZRn5kHIIaBRDFXpg%2Bxv4gZtweNbUcrfyZoYGIOLJoALbyiINoIoFgrto1QA) x 2
+47uF 1206 Ceramic Cap on Digi-Key via Kemet ([link](https://www.digikey.com/en/products/detail/kemet/C1206C476M8PAC7800/1950668?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRAHZYBWMKkAsABgA5KAme8KgTjdnJABdAgAcALlBABlMQCcAlgDsA5iAC%2BDAGwIQySOmz4ipEMwDM5MBGEhxkmQpXqCbRrG469B3AWKQy-AAEAK0AYkKiEpAgAKqK8mIA8igAsjhoWACusjjOIAC02tC6UHKZRn5kHIIaBRDFXpg%2Bxv4gZtweNbUcrfyZoYGIOLJoALbyiINoIoFgrto1QA)) x 2
 
 ![image](https://user-images.githubusercontent.com/113714411/190839715-afc8d8a2-ba25-43a2-9845-98e546a5ea4b.png)
 
@@ -82,7 +82,7 @@ IC Op Amp 4-Ckt on Digi-Key via Onsemi ([link](https://www.digikey.com/en/produc
 
 ![image](https://user-images.githubusercontent.com/113714411/190838967-49599d7d-ac60-4cac-9578-bee0187a6348.png)
 
-2.5mm x 5.5mm Barrel Jack on Digi-Key via CUI Devices ([link](https://www.digikey.com/en/products/detail/cui-devices/PJ-037BH-SMT-TR/1530977)) x 2
+2.5mm x 5.5mm Barrel Jack on Digi-Key via CUI Devices ([link](https://www.digikey.com/en/products/detail/cui-devices/PJ-037BH-SMT-TR/1530977)) x 1
 
 ![image](https://user-images.githubusercontent.com/113714411/190842337-80a67dff-d928-42f9-af10-05ff7b50a439.png)
 
@@ -99,6 +99,10 @@ M4 22mm Nylon Standoff on Digi-Key via Essentra Components ([link](https://www.d
 M4 5mm Steel Screw on Digi-Key via B&F Fastener Supply ([link](https://www.digikey.com/en/products/detail/b-f-fastener-supply/MPMS-004-0005-PH/274958)) x 4
 
 ![image](https://user-images.githubusercontent.com/113714411/190842908-0bee4f89-131e-423e-b20b-92cd0a01a5e3.png)
+
+# Board BOM
+
+![image](https://user-images.githubusercontent.com/113714411/190879625-25d6e0d1-dd10-4068-9fd6-89e423668d5f.png)
 
 # Altium Library Creation
 
